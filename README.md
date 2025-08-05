@@ -45,3 +45,5 @@ This project focuses on implementing a **quantum oracle** using **photonic syste
 | Outcomes                | Demonstrated quantum computation principles using photonics |
 
 ---
+📌 Status
+🚧 Project is currently ongoing — simulations and experiments are in progress.
